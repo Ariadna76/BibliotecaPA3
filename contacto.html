@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca — Contacto</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header class="site-header">
+    <div class="container header-inner">
+        <a href="index.html" class="logo">
+        <img src="images/LOGOUL.jpg" alt="Logo Biblioteca" class="logo-img">
+        </a>
+        <nav class="nav">
+        <ul class="nav-list">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="libros.html">Libros</a></li>
+            <li><a href="autores.html">Autores</a></li>
+            <li><a href="generos.html">Géneros</a></li>
+            <li><a href="contacto.html" class="active">Contacto</a></li>
+        </ul>
+        </nav>
+    </div>
+    </header>
+
+    <main class="container contact-form">
+    <h1>Formulario de Contacto</h1>
+    <p>Envíanos tus consultas o sugerencias completando el siguiente formulario.</p>
+
+    <form action="mailto:correo@gmail.com" method="post" enctype="text/plain">
+        <div class="form-row">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+        </div>
+
+        <div class="form-row">
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" name="correo" placeholder="correo@gmail.com" required>
+        </div>
+
+        <div class="form-row">
+        <label for="motivo">Motivo</label>
+        <select id="motivo" name="motivo" required>
+            <option value="">Selecciona...</option>
+            <option value="consulta">Consulta</option>
+            <option value="sugerencia">Sugerencia</option>
+            <option value="otro">Otro</option>
+        </select>
+        </div>
+
+        <div class="form-row">
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="6" placeholder="Escribe aquí tu mensaje: " required></textarea>
+        </div>
+
+        <div class="form-row">
+        <button type="submit" class="btn">Enviar</button>
+        </div>
+    </form>
+    </main>
+
+    <footer class="site-footer">
+    <img src="svg/decorativo.svg" alt="Elemento decorativo" class="footer-svg">
+    <div class="container">
+        <p>&copy; Universo de Libros — Contacto.</p>
+    </div>
+    </footer>
+
+</body>
+</html>
