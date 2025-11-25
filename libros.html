@@ -6,170 +6,232 @@
     <title>Biblioteca — Libros</title>
     <link rel="stylesheet" href="css/estilos.css">
 </head>
+
 <body>
 
-    <header class="site-header">
+<div id="cart-modal" class="cart-modal">
+    <div class="cart-content">
+        <span id="close-cart" class="close-cart">&times;</span>
+        <h2>Tu carrito</h2>
+        <div id="cart-items"></div>
+        <button class="btn comprar-btn">Proceder a compra</button>
+    </div>
+</div>
+
+<header class="site-header">
     <div class="container header-inner">
         <a href="index.html" class="logo">
-        <img src="images/LOGOUL.jpg" alt="Logo Biblioteca" class="logo-img">
+            <img src="images/LOGOUL.jpg" alt="Logo Biblioteca" class="logo-img">
         </a>
-        <nav class="nav">
-        <ul class="nav-list">
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="libros.html" class="active">Libros</a></li>
-            <li><a href="autores.html">Autores</a></li>
-            <li><a href="generos.html">Géneros</a></li>
-            <li><a href="contacto.html">Contacto</a></li>
-        </ul>
-        </nav>
-    </div>
-    </header>
 
-    <main class="container">
+        <nav class="nav">
+    <ul class="nav-list">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="libros.html">Libros</a></li>
+        <li><a href="autores.html">Autores</a></li>
+        <li><a href="generos.html">Géneros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+
+        
+        <li>
+            <button id="cart-btn" class="cart-btn">🛒 <span id="cart-count">0</span></button>
+        </li>
+    </ul>
+</nav>
+
+    </div>
+</header>
+
+<main class="container">
     <h1>Catálogo de Libros</h1>
 
     <section>
         <table class="book-table">
-        <thead>
-            <tr>
-            <th>Título</th>
-            <th>Autor</th>
-            <th>Año</th>
-            <th>Género</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-            <td>El Principito</td>
-            <td>Antoine de Saint-Exupéry</td>
-            <td>1943</td>
-            <td>Fantasía</td>
-            </tr>
-            <tr>
-            <td>El Hobbit</td>
-            <td>J. R. R. Tolkien</td>
-            <td>1937</td>
-            <td>Fantasía</td>
-            </tr>
-            <tr>
-            <td>Harry Potter y la piedra filosofal</td>
-            <td>J. K. Rowling</td>
-            <td>1997</td>
-            <td>Fantasía</td>
-            </tr>
-            <tr>
-            <td>Las Crónicas de Narnia</td>
-            <td>C. S. Lewis</td>
-            <td>1950</td>
-            <td>Fantasía</td>
-            </tr>
-            <tr>
-            <td>Cien años de soledad</td>
-            <td>Gabriel García Márquez</td>
-            <td>1967</td>
-            <td>Realismo mágico</td>
-            </tr>
-            <tr>
-            <td>La casa de los espíritus</td>
-            <td>Isabel Allende</td>
-            <td>1982</td>
-            <td>Realismo mágico</td>
-            </tr>
-            <tr>
-            <td>Pedro Páramo</td>
-            <td>Juan Rulfo</td>
-            <td>1955</td>
-            <td>Realismo mágico</td>
-            </tr>
-            <tr>
-            <td>El otoño del patriarca</td>
-            <td>Gabriel García Márquez</td>
-            <td>1975</td>
-            <td>Realismo mágico</td>
-            </tr>
-            <tr>
-            <td>Orgullo y prejuicio</td>
-            <td>Jane Austen</td>
-            <td>1813</td>
-            <td>Romance</td>
-            </tr>
-            <tr>
-            <td>Romeo y Julieta</td>
-            <td>William Shakespeare</td>
-            <td>1597</td>
-            <td>Romance</td>
-            </tr>
-            <tr>
-            <td>Bajo la misma estrella</td>
-            <td>John Green</td>
-            <td>2012</td>
-            <td>Romance</td>
-            </tr>
-            <tr>
-            <td>Posdata: Te amo</td>
-            <td>Cecelia Ahern</td>
-            <td>2004</td>
-            <td>Romance</td>
-            </tr>
-            <tr>
-            <td>La isla del tesoro</td>
-            <td>Robert Louis Stevenson</td>
-            <td>1883</td>
-            <td>Aventura</td>
-            </tr>
-            <tr>
-            <td>Los tres mosqueteros</td>
-            <td>Alexandre Dumas</td>
-            <td>1844</td>
-            <td>Aventura</td>
-            </tr>
-            <tr>
-            <td>Robinson Crusoe</td>
-            <td>Daniel Defoe</td>
-            <td>1719</td>
-            <td>Aventura</td>
-            </tr>
-            <tr>
-            <td>Viaje al centro de la Tierra</td>
-            <td>Julio Verne</td>
-            <td>1864</td>
-            <td>Aventura</td>
-            </tr>
-            <tr>
-            <td>1984</td>
-            <td>Jostein Gaarder</td>
-            <td>1991</td>
-            <td>Filosofía</td>
-            </tr>
-            <tr>
-            <td>Así habló Zaratustra</td>
-            <td>Friedrich Nietzsche</td>
-            <td>1883</td>
-            <td>Filosofía</td>
-            </tr>
-            <tr>
-            <td>Meditaciones</td>
-            <td>Marco Aurelio</td>
-            <td>180</td>
-            <td>Filosofía</td>
-            </tr>
-            <tr>
-            <td>La República</td>
-            <td>Platón</td>
-            <td>380 a.C.</td>
-            <td>Filosofía</td>
-            </tr>
-        </tbody>
+            <thead>
+                <tr>
+                    <th>Título</th>
+                    <th>Autor</th>
+                    <th>Año</th>
+                    <th>Género</th>
+                    <th>Acción</th> 
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>El Principito</td>
+                    <td>Antoine de Saint-Exupéry</td>
+                    <td>1943</td>
+                    <td>Fantasía</td>
+                    <td><button class="add-cart" data-title="El Principito">Añadir</button></td>
+                </tr>
+
+                <tr>
+                    <td>El Hobbit</td>
+                    <td>J. R. R. Tolkien</td>
+                    <td>1937</td>
+                    <td>Fantasía</td>
+                    <td><button class="add-cart" data-title="El Hobbit">Añadir</button></td>
+                </tr>
+
+                <tr>
+                    <td>Harry Potter y la piedra filosofal</td>
+                    <td>J. K. Rowling</td>
+                    <td>1997</td>
+                    <td>Fantasía</td>
+                    <td><button class="add-cart" data-title="Harry Potter y la piedra filosofal">Añadir</button></td>
+                </tr>
+
+                <tr>
+                    <td>Las Crónicas de Narnia</td>
+                    <td>C. S. Lewis</td>
+                    <td>1950</td>
+                    <td>Fantasía</td>
+                    <td><button class="add-cart" data-title="Las Crónicas de Narnia">Añadir</button></td>
+                </tr>
+
+                <tr>
+                    <td>Cien años de soledad</td>
+                    <td>Gabriel García Márquez</td>
+                    <td>1967</td>
+                    <td>Realismo mágico</td>
+                    <td><button class="add-cart" data-title="Cien años de soledad">Añadir</button></td>
+                </tr>
+
+                <tr>
+                    <td>La casa de los espíritus</td>
+                    <td>Isabel Allende</td>
+                    <td>1982</td>
+                    <td>Realismo mágico</td>
+                    <td><button class="add-cart" data-title="La casa de los espíritus">Añadir</button></td>
+                </tr>
+
+                <tr>
+                    <td>Pedro Páramo</td>
+                    <td>Juan Rulfo</td>
+                    <td>1955</td>
+                    <td>Realismo mágico</td>
+                    <td><button class="add-cart" data-title="Pedro Páramo">Añadir</button></td>
+                </tr>
+
+                <tr>
+                    <td>El otoño del patriarca</td>
+                    <td>Gabriel García Márquez</td>
+                    <td>1975</td>
+                    <td>Realismo mágico</td>
+                    <td><button class="add-cart" data-title="El otoño del patriarca">Añadir</button></td>
+                </tr>
+
+                <tr>
+                    <td>Orgullo y prejuicio</td>
+                    <td>Jane Austen</td>
+                    <td>1813</td>
+                    <td>Romance</td>
+                    <td><button class="add-cart" data-title="Orgullo y prejuicio">Añadir</button></td>
+                </tr>
+
+                <tr>
+                    <td>Romeo y Julieta</td>
+                    <td>William Shakespeare</td>
+                    <td>1597</td>
+                    <td>Romance</td>
+                    <td><button class="add-cart" data-title="Romeo y Julieta">Añadir</button></td>
+                </tr>
+
+                <tr>
+                    <td>Bajo la misma estrella</td>
+                    <td>John Green</td>
+                    <td>2012</td>
+                    <td>Romance</td>
+                    <td><button class="add-cart" data-title="Bajo la misma estrella">Añadir</button></td>
+                </tr>
+
+                <tr>
+                    <td>Posdata: Te amo</td>
+                    <td>Cecelia Ahern</td>
+                    <td>2004</td>
+                    <td>Romance</td>
+                    <td><button class="add-cart" data-title="Posdata: Te amo">Añadir</button></td>
+                </tr>
+
+                <tr>
+                    <td>La isla del tesoro</td>
+                    <td>Robert Louis Stevenson</td>
+                    <td>1883</td>
+                    <td>Aventura</td>
+                    <td><button class="add-cart" data-title="La isla del tesoro">Añadir</button></td>
+                </tr>
+
+                <tr>
+                    <td>Los tres mosqueteros</td>
+                    <td>Alexandre Dumas</td>
+                    <td>1844</td>
+                    <td>Aventura</td>
+                    <td><button class="add-cart" data-title="Los tres mosqueteros">Añadir</button></td>
+                </tr>
+
+                <tr>
+                    <td>Robinson Crusoe</td>
+                    <td>Daniel Defoe</td>
+                    <td>1719</td>
+                    <td>Aventura</td>
+                    <td><button class="add-cart" data-title="Robinson Crusoe">Añadir</button></td>
+                </tr>
+
+                <tr>
+                    <td>Viaje al centro de la Tierra</td>
+                    <td>Julio Verne</td>
+                    <td>1864</td>
+                    <td>Aventura</td>
+                    <td><button class="add-cart" data-title="Viaje al centro de la Tierra">Añadir</button></td>
+                </tr>
+
+                <tr>
+                    <td>1984</td>
+                    <td>Jostein Gaarder</td>
+                    <td>1991</td>
+                    <td>Filosofía</td>
+                    <td><button class="add-cart" data-title="1984">Añadir</button></td>
+                </tr>
+
+                <tr>
+                    <td>Así habló Zaratustra</td>
+                    <td>Friedrich Nietzsche</td>
+                    <td>1883</td>
+                    <td>Filosofía</td>
+                    <td><button class="add-cart" data-title="Así habló Zaratustra">Añadir</button></td>
+                </tr>
+
+                <tr>
+                    <td>Meditaciones</td>
+                    <td>Marco Aurelio</td>
+                    <td>180</td>
+                    <td>Filosofía</td>
+                    <td><button class="add-cart" data-title="Meditaciones">Añadir</button></td>
+                </tr>
+
+                <tr>
+                    <td>La República</td>
+                    <td>Platón</td>
+                    <td>380 a.C.</td>
+                    <td>Filosofía</td>
+                    <td><button class="add-cart" data-title="La República">Añadir</button></td>
+                </tr>
+
+            </tbody>
         </table>
     </section>
-    </main>
+</main>
 
-    <footer class="site-footer">
+<footer class="site-footer">
     <img src="svg/decorativo.svg" alt="Elemento decorativo" class="footer-svg">
     <div class="container">
         <p>&copy; Universo de Libros — Catálogo de libros.</p>
     </div>
-    </footer>
+</footer>
+
+<script src="js/app.js"></script>
 
 </body>
 </html>
